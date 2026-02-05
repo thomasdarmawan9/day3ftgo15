@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Web Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .wrapper-card {
+            width: 100%;
+            height: 500px;
+            display: flex;
+        }
+
+        .card{
+            width: 30%;
+            height: 400px;
+            background: aqua;
+        }
+
+        @media only screen and (max-width: 345px){
+           .wrapper-card{
+                display: block;
+            }
+          .card {
+            width: 100%;
+          }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper-card">
+        <div class="card">
+            <h2>Card Title</h2>
+            <p>This is a sample card content.</p>
+        </div>
+
+        <div class="card">
+            <h2>Card Title</h2>
+            <p>This is a sample card content.</p>
+        </div>
+
+        <div class="card">
+            <h2>Card Title</h2>
+            <p>This is a sample card content.</p>
+        </div>
+    </div>
+</body>
+</html>
